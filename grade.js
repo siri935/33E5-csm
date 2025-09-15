@@ -1,4 +1,3 @@
-
 function calculateGrade(marks) {
   if (marks >= 90 && marks <= 100) {
     return "A+";
